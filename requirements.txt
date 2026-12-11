@@ -1,0 +1,4 @@
+pyTelegramBotAPI==4.29.1
+requests==2.32.3
+Pillow==11.1.0
+Flask==3.1.0
